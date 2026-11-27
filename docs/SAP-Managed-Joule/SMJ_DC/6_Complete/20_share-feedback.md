@@ -21,7 +21,7 @@ Your feedback on this mission is valuable for:
 Rate this mission and leave a comment using the **Feedback** button at the bottom of the Discovery Center mission page.
 
 <!-- IMAGE: Discovery Center mission page showing the Feedback/Rate button at the bottom -->
-![Discovery Center Feedback Button](images/complete_feedback-button.png)
+![Discovery Center Feedback Button](image.png)
 
 ---
 
