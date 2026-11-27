@@ -42,7 +42,7 @@ SAP Managed Joule introduces **Joule Work** — a new UI for AI that goes beyond
 | **Joule Work** | New UI for AI — unified workspace for conversations, spaces, and agent access across SAP systems |
 | **Joule Work Desktop** | Native desktop app for Windows and macOS — web search and local file access |
 | **Joule Work Mobile App** | Native mobile version of Joule Work — formerly known as SAP Mobile Start |
-| **V10 Agentic Thinking** *(EAC only)* | Multi-step AI reasoning mode — complex analysis, document processing, and autonomous task execution |
+| **V10 Agentic Thinking** | Multi-step AI reasoning mode — complex analysis, document processing, and autonomous task execution |
 | **SAP Knowledge Graph** | Grounds Joule responses in SAP business context — understands your connected systems and their data automatically |
 | **Joule Studio** | Build and run custom AI agents, workflows, and applications — available as an optional add-on after core provisioning |
 
@@ -93,7 +93,7 @@ After provisioning, SAP automatically creates and operates these tenants on your
 | IAS/IPS Configuration | Customer-managed | SAP-managed (CIS) |
 | Monitoring & Support | Customer-led | SAP-operated |
 | Innovation delivery | Manual updates required | Continuous and automatic |
-| Joule Work & V10 Agentic Thinking *(EAC only)* | Not available | Available |
+| Joule Work & V10 Agentic Thinking | Not available | Available |
 
 ---
 
