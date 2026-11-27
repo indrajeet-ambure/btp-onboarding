@@ -1,10 +1,3 @@
----
-title: Provision Core Components in SAP for Me
-label: Important
-phase: Set Up
-estimated_time: 20 minutes (+ 5–10 minutes background provisioning)
----
-
 # Provision Core Components in SAP for Me
 
 ## Objective

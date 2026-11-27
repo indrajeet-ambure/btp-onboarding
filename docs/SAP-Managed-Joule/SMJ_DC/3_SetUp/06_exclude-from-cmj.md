@@ -1,10 +1,3 @@
----
-title: Exclude Systems from Customer Managed Joule
-label: Important
-phase: Set Up
-estimated_time: 20 minutes
----
-
 # Exclude Systems from Customer Managed Joule
 
 ## Objective

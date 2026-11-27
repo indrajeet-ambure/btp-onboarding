@@ -1,11 +1,3 @@
----
-title: Verify Joule Icon in LoB Systems
-label: Test
-phase: Post Provisioning Setup
-estimated_time: 30 minutes
-prerequisite: Core infrastructure validation passed (../3_SetUp/16_core-validation.md)
----
-
 # Verify Joule Icon in LoB Systems
 
 ## Objective

@@ -1,10 +1,3 @@
----
-title: Complete the Mission
-label: Important
-phase: Complete
-estimated_time: 15 minutes
----
-
 # Complete the Mission
 
 ## Objective

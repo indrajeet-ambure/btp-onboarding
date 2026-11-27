@@ -1,11 +1,3 @@
----
-title: SAP Sales and Service Cloud v2 Integration
-label: Important
-phase: Set Up
-estimated_time: 30 minutes
-prerequisite: SMJ provisioned (setup_provision-smj.md)
----
-
 # SAP Sales and Service Cloud v2 Integration
 
 > 📌 **A dedicated Discovery Mission covers the full SMJ integration with SAP Sales and Service Cloud v2 in detail.**

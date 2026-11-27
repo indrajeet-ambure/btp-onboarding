@@ -1,10 +1,3 @@
----
-title: Identity Provisioning — Handled by SAP
-label: Automated
-phase: Set Up
-estimated_time: 0 minutes
----
-
 # Identity Provisioning — Handled by SAP
 
 ## What Happens Here

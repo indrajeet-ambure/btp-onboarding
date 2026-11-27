@@ -1,11 +1,3 @@
----
-title: SAP IBP Integration
-label: Important
-phase: Post Provisioning Setup
-estimated_time: TBD
-draft: true
----
-
 # SAP IBP Integration
 
 > 📌 **A dedicated Discovery Mission covers the full SMJ integration with SAP Integrated Business Planning in detail.**

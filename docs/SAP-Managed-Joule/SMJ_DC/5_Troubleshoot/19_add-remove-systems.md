@@ -1,10 +1,3 @@
----
-title: Add or Remove Systems Post-Setup
-label: Important
-phase: Troubleshoot
-estimated_time: 15 minutes
----
-
 # Add or Remove Systems Post-Setup
 
 ## Objective

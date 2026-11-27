@@ -1,11 +1,3 @@
----
-title: Integration to SAP S/4HANA Cloud, public edition
-label: Important
-phase: Set Up
-estimated_time: 20 minutes
-prerequisite: SMJ provisioned (setup_provision-smj.md)
----
-
 # Integration to SAP S/4HANA Cloud, public edition
 
 ## Objective

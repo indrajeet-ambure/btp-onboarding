@@ -1,9 +1,3 @@
----
-title: Share Your Feedback
-label: Collaborate
-phase: Complete
-estimated_time: 10 minutes
----
 
 # Share Your Feedback
 

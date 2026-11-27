@@ -1,10 +1,3 @@
----
-title: Solution Overview
-label: Basics
-phase: Discover
-estimated_time: 15 minutes
----
-
 # Solution Overview — SAP Managed Joule
 
 ## What is SAP Managed Joule?

@@ -1,10 +1,3 @@
----
-title: Check Commercial Entitlements & System Versions
-label: Important, prerequisites
-phase: Prepare
-estimated_time: 30 minutes
----
-
 # Check Commercial Entitlements & System Versions
 
 ## Objective

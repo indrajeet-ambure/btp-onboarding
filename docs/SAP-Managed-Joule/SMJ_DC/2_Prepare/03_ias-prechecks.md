@@ -1,10 +1,3 @@
----
-title: Validate Cloud Identity Services (CIS) Configuration
-label: Important, prerequisites
-phase: Prepare
-estimated_time: 45 minutes
----
-
 # Validate Cloud Identity Services (CIS) Configuration
 
 ## Objective

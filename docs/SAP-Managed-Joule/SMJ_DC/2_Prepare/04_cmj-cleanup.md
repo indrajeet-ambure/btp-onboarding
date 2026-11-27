@@ -1,10 +1,3 @@
----
-title: Clean Up Customer Managed Joule (If Applicable)
-label: prerequisites
-phase: Prepare
-estimated_time: 30 minutes
----
-
 # Clean Up Customer Managed Joule (If Applicable)
 
 ## Objective

@@ -1,10 +1,3 @@
----
-title: Troubleshoot Common Issues
-label: Important
-phase: Troubleshoot
-estimated_time: Reference — use as needed
----
-
 # Troubleshoot Common Issues
 
 ## Objective

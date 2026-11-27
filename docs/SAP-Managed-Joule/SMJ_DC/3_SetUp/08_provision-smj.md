@@ -1,11 +1,3 @@
----
-title: Provision SAP Managed Joule for All LoB Systems
-label: Important
-phase: Set Up
-estimated_time: 30 minutes (+ 10–15 minutes background provisioning)
-prerequisite: Core Components must be provisioned and green before starting this step
----
-
 # Provision SAP Managed Joule for All LoB Systems
 
 ## Objective

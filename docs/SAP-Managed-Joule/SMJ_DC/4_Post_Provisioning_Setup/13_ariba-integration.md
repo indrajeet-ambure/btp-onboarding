@@ -1,11 +1,3 @@
----
-title: Integration to SAP Ariba
-label: Important
-phase: Set Up
-estimated_time: 15 minutes
-prerequisite: SMJ provisioned with Ariba selected as a connected application (setup_provision-smj.md)
----
-
 # Integration to SAP Ariba
 
 ## Objective

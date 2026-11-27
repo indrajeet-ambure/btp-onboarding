@@ -1,10 +1,3 @@
----
-title: Verify Required Admin Access
-label: prerequisites
-phase: Prepare
-estimated_time: 15 minutes
----
-
 # Verify Required Admin Access
 
 ## Objective

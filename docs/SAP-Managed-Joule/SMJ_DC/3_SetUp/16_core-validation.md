@@ -1,10 +1,3 @@
----
-title: Validate Core Infrastructure & Formations
-label: Test
-phase: Set Up
-estimated_time: 30 minutes
----
-
 # Validate Core Infrastructure & Formations
 
 ## Objective

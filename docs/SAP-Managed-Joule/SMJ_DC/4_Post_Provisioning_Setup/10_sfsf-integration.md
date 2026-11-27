@@ -1,11 +1,3 @@
----
-title: Integration to SAP SuccessFactors
-label: Important
-phase: Set Up
-estimated_time: 20 minutes
-prerequisite: SMJ provisioned (../3_SetUp/08_provision-smj.md)
----
-
 # Integration to SAP SuccessFactors
 
 ## Objective
