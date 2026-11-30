@@ -78,7 +78,7 @@ After provisioning, SAP automatically creates and operates these tenants on your
 | **DAS** | Joule Core | End-user runtime (`https://<tenant>.<region>.sapdas.cloud.sap`) |
 
 <!-- IMAGE: Architecture diagram showing SMJ core components and LoB connections -->
-![SMJ Architecture Overview](images/discover_architecture.png)
+![SMJ Architecture Overview](images/discover_architecture.drawio)
 
 *Source: [SAP Architecture Center — SAP AI Agent Hub](https://architecture.learning.sap.com/docs/ref-arch/jkg4j2)*
 
